@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: red;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.caixa-login {
+  background-color: red;
+  width: 320px;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid red;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+#mensagem {
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* parte do design da parte de login */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1e293b;
+  min-height: 100vh;
+}
+
+.pagina-login {
+  display: flex;
+  min-height: 100vh;
+}
+
+.faixa {
+  width: 40%;
+  background: linear-gradient(160deg, #000000, #3b0a0a 75%, #8b0000);
+  border-right: 4px solid #dc2626;
+  color: green;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.marca {
+  font-family: Impact, 'Arial Black', sans-serif;
+  font-size: 56px;
+  letter-spacing: 4px;
+}
+
+.marca span {
+  color: #dc2626;
+}
+
+.slogan {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #d1d5db;
+}
+
+.lado-login {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.caixa-login {
+  background-color: white;
+  width: 320px;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+#mensagem {
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .pagina-login {
+    flex-direction: column;
+  }
+
+  .faixa {
+    width: 100%;
+    border-right: none;
+    border-bottom: 4px solid #dc2626;
+    padding: 30px 20px;
+  }
+
+  .marca {
+    font-size: 40px;
+  }
+}
